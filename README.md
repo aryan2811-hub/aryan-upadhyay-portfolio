@@ -8,7 +8,7 @@ Premium developer portfolio for 2027 IT placements.
 Aryan Upadhyay — B.Tech Computer Science Engineering, GLA University Mathura (2027).
 Computer Science Engineer | Software Developer | AI Enthusiast.
 
-Featured projects: AI Digital Twin for Small Businesses, real-time ChatApp, Nightwriter, VoiceMorph-AI.
+Featured projects: BugBoard, AI Digital Twin for Small Businesses, real-time ChatApp, Nightwriter, VoiceMorph-AI.
 
 ## Tech
 Single-page static site: HTML, CSS, JavaScript. No build step. Hosted free on GitHub Pages.
@@ -19,4 +19,5 @@ Edit `index.html` (and copy it to `404.html`), commit, and push to `main`. GitHu
 ## Links
 - GitHub: https://github.com/aryan2811-hub
 - LinkedIn: https://www.linkedin.com/in/aryan-upadhyay-186466273/
+- BugBoard: https://bugboard-mu.vercel.app
 - Nightwriter: https://aryan2811-hub.github.io/nightwriter-journal/
